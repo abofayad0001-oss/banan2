@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الكوتشات - Banan</title>
+    <meta name="description" content="منصة الكوتشات الرائدة للمنتجات التدريبية والكوتشين. اكتشف 20 منتجًا مميزًا مع تقييمات وطلبات فورية عبر واتساب.">
+    <meta name="keywords" content="كوتشات, منتجات تدريبية, كوتشين, تدريب, واتساب">
+    <meta name="author" content="Banan Platform">
+    <link rel="canonical" href="https://banan.com">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Banan</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#reviews">التقييمات</a></li>
+                    <li><a href="#faq">الأسئلة</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <input type="text" id="search-input" placeholder="ابحث عن منتج..." class="search-input">
+                <button id="theme-toggle" class="theme-toggle" aria-label="تبديل الوضع">☀️</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <h2>اكتشف عالم الكوتشات والتدريب</h2>
+            <p>منصة Banan تقدم أفضل المنتجات التدريبية مع تقييمات حقيقية وطلبات فورية.</p>
+            <a href="#products" class="cta-btn">استكشف المنتجات</a>
+        </div>
+    </section>
+
+    <section id="trust" class="trust">
+        <div class="container">
+            <h3>لماذا تثق بنا؟</h3>
+            <div class="trust-items">
+                <div class="trust-item">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="جودة عالية" loading="lazy">
+                    <h4>جودة عالية</h4>
+                    <p>منتجات معتمدة من خبراء.</p>
+                </div>
+                <div class="trust-item">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=100&h=100&fit=crop" alt="دعم 24/7" loading="lazy">
+                    <h4>دعم 24/7</h4>
+                    <p>فريقنا جاهز لمساعدتك.</p>
+                </div>
+                <div class="trust-item">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=100&h=100&fit=crop" alt="ضمان الرضا" loading="lazy">
+                    <h4>ضمان الرضا</h4>
+                    <p>إرجاع مجاني إذا لم تعجبك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <div class="container">
+            <h3>المنتجات</h3>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="coaching">كوتشين</button>
+                <button class="filter-btn" data-filter="training">تدريب</button>
+            </div>
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h3>تقييمات العملاء</h3>
+            <div class="reviews-grid">
+                <div class="review">
+                    <div class="rating" data-rating="5"></div>
+                    <p>"منتج رائع، غير حياتي!"</p>
+                    <cite>- أحمد محمد</cite>
+                </div>
+                <div class="review">
+                    <div class="rating" data-rating="4"></div>
+                    <p>"خدمة ممتازة وسرعة في الرد."</p>
+                    <cite>- فاطمة علي</cite>
+                </div>
+                <div class="review">
+                    <div class="rating" data-rating="5"></div>
+                    <p>"أنصح الجميع بهذه المنصة."</p>
+                    <cite>- محمد حسن</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta">
+        <div class="container">
+            <h3>ابدأ رحلتك اليوم</h3>
+            <p>اطلب منتجك المفضل الآن عبر واتساب.</p>
+            <button class="cta-btn" id="cta-order">اطلب الآن</button>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <h3>الأسئلة الشائعة</h3>
+            <details>
+                <summary>كيف أطلب منتجًا؟</summary>
+                <p>اضغط على زر الطلب وستفتح محادثة واتساب.</p>
+            </details>
+            <details>
+                <summary>هل المنتجات معتمدة؟</summary>
+                <p>نعم، جميع المنتجات معتمدة من خبراء.</p>
+            </details>
+            <details>
+                <summary>ما هي سياسة الإرجاع؟</summary>
+                <p>إرجاع مجاني خلال 30 يومًا.</p>
+            </details>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Banan. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="product-modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <span class="close" aria-label="إغلاق">&times;</span>
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" src="" alt="" loading="lazy">
+            <p id="modal-description"></p>
+            <div class="rating" id="modal-rating"></div>
+            <p id="modal-price"></p>
+            <button id="modal-order" class="cta-btn">اطلب عبر واتساب</button>
+        </div>
+    </div>
+
+    <div id="order-modal" class="modal" role="dialog" aria-labelledby="order-title" aria-hidden="true">
+        <div class="modal-content">
+            <span class="close" aria-label="إغلاق">&times;</span>
+            <h2 id="order-title">اطلب الآن</h2>
+            <form id="order-form">
+                <label for="name">الاسم:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="address">العنوان:</label>
+                <input type="text" id="address" name="address" required>
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <label for="size">المقاس:</label>
+                <input type="text" id="size" name="size" required>
+                <label for="color">اللون:</label>
+                <input type="text" id="color" name="color" required>
+                <label for="product">المنتج:</label>
+                <input type="text" id="product" name="product" required>
+                <button type="submit" id="submit-btn" class="cta-btn">إرسال طلب</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
