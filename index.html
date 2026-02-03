@@ -1,170 +1,86 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>منصة الكوتشات - Banan</title>
-    <meta name="description" content="منصة الكوتشات الرائدة للمنتجات التدريبية والكوتشين. اكتشف 20 منتجًا مميزًا مع تقييمات وطلبات فورية عبر واتساب.">
-    <meta name="keywords" content="كوتشات, منتجات تدريبية, كوتشين, تدريب, واتساب">
-    <meta name="author" content="Banan Platform">
-    <link rel="canonical" href="https://banan.com">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BANAN Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;900&family=Outfit:wght@300;400;600&display=swap"
+    rel="stylesheet">
 </head>
-<body data-theme="dark">
-    <header class="header">
-        <div class="container">
-            <h1 class="logo">Banan</h1>
-            <nav class="nav">
-                <ul>
-                    <li><a href="#hero">الرئيسية</a></li>
-                    <li><a href="#products">المنتجات</a></li>
-                    <li><a href="#reviews">التقييمات</a></li>
-                    <li><a href="#faq">الأسئلة</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <input type="text" id="search-input" placeholder="ابحث عن منتج..." class="search-input">
-                <button id="theme-toggle" class="theme-toggle" aria-label="تبديل الوضع">☀️</button>
-            </div>
-        </div>
-    </header>
 
-    <section id="hero" class="hero">
-        <div class="container">
-            <h2>اكتشف عالم الكوتشات والتدريب</h2>
-            <p>منصة Banan تقدم أفضل المنتجات التدريبية مع تقييمات حقيقية وطلبات فورية.</p>
-            <a href="#products" class="cta-btn">استكشف المنتجات</a>
-        </div>
-    </section>
+<body>
 
-    <section id="trust" class="trust">
-        <div class="container">
-            <h3>لماذا تثق بنا؟</h3>
-            <div class="trust-items">
-                <div class="trust-item">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="جودة عالية" loading="lazy">
-                    <h4>جودة عالية</h4>
-                    <p>منتجات معتمدة من خبراء.</p>
-                </div>
-                <div class="trust-item">
-                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=100&h=100&fit=crop" alt="دعم 24/7" loading="lazy">
-                    <h4>دعم 24/7</h4>
-                    <p>فريقنا جاهز لمساعدتك.</p>
-                </div>
-                <div class="trust-item">
-                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=100&h=100&fit=crop" alt="ضمان الرضا" loading="lazy">
-                    <h4>ضمان الرضا</h4>
-                    <p>إرجاع مجاني إذا لم تعجبك.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
 
-    <section id="products" class="products">
-        <div class="container">
-            <h3>المنتجات</h3>
-            <div class="filters">
-                <button class="filter-btn active" data-filter="all">الكل</button>
-                <button class="filter-btn" data-filter="coaching">كوتشين</button>
-                <button class="filter-btn" data-filter="training">تدريب</button>
-            </div>
-            <div class="products-grid" id="products-grid">
-                <!-- Products will be loaded here -->
-            </div>
-        </div>
-    </section>
+      <!-- Mobile Menu Button -->
+      <button class="icon-btn menu-btn">
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
 
-    <section id="reviews" class="reviews">
-        <div class="container">
-            <h3>تقييمات العملاء</h3>
-            <div class="reviews-grid">
-                <div class="review">
-                    <div class="rating" data-rating="5"></div>
-                    <p>"منتج رائع، غير حياتي!"</p>
-                    <cite>- أحمد محمد</cite>
-                </div>
-                <div class="review">
-                    <div class="rating" data-rating="4"></div>
-                    <p>"خدمة ممتازة وسرعة في الرد."</p>
-                    <cite>- فاطمة علي</cite>
-                </div>
-                <div class="review">
-                    <div class="rating" data-rating="5"></div>
-                    <p>"أنصح الجميع بهذه المنصة."</p>
-                    <cite>- محمد حسن</cite>
-                </div>
-            </div>
-        </div>
-    </section>
+      <a href="index.html" class="header__logo">BANAN Store</a>
 
-    <section id="cta" class="cta">
-        <div class="container">
-            <h3>ابدأ رحلتك اليوم</h3>
-            <p>اطلب منتجك المفضل الآن عبر واتساب.</p>
-            <button class="cta-btn" id="cta-order">اطلب الآن</button>
-        </div>
-    </section>
+      <!-- Icons -->
+      <div class="header__icons">
+        <button class="icon-btn" onclick="toggleSearch()">
+          <svg viewBox="0 0 24 24" stroke="currentColor">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
 
-    <section id="faq" class="faq">
-        <div class="container">
-            <h3>الأسئلة الشائعة</h3>
-            <details>
-                <summary>كيف أطلب منتجًا؟</summary>
-                <p>اضغط على زر الطلب وستفتح محادثة واتساب.</p>
-            </details>
-            <details>
-                <summary>هل المنتجات معتمدة؟</summary>
-                <p>نعم، جميع المنتجات معتمدة من خبراء.</p>
-            </details>
-            <details>
-                <summary>ما هي سياسة الإرجاع؟</summary>
-                <p>إرجاع مجاني خلال 30 يومًا.</p>
-            </details>
-        </div>
-    </section>
+        <a href="cart.html" class="icon-btn">
+          <svg viewBox="0 0 24 24" stroke="currentColor">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2023 Banan. جميع الحقوق محفوظة.</p>
-        </div>
-    </footer>
+        <button class="icon-btn">
+          <svg viewBox="0 0 24 24" stroke="currentColor">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <!-- Modals -->
-    <div id="product-modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
-        <div class="modal-content">
-            <span class="close" aria-label="إغلاق">&times;</span>
-            <h2 id="modal-title"></h2>
-            <img id="modal-image" src="" alt="" loading="lazy">
-            <p id="modal-description"></p>
-            <div class="rating" id="modal-rating"></div>
-            <p id="modal-price"></p>
-            <button id="modal-order" class="cta-btn">اطلب عبر واتساب</button>
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-bar__inner">
+        <div class="filter-group">
+          <!-- TODO: Filter Dropdowns -->
         </div>
+        <div class="layout-toggle">
+          <!-- TODO: Grid/List Toggle -->
+        </div>
+      </div>
     </div>
 
-    <div id="order-modal" class="modal" role="dialog" aria-labelledby="order-title" aria-hidden="true">
-        <div class="modal-content">
-            <span class="close" aria-label="إغلاق">&times;</span>
-            <h2 id="order-title">اطلب الآن</h2>
-            <form id="order-form">
-                <label for="name">الاسم:</label>
-                <input type="text" id="name" name="name" required>
-                <label for="address">العنوان:</label>
-                <input type="text" id="address" name="address" required>
-                <label for="phone">رقم الهاتف:</label>
-                <input type="tel" id="phone" name="phone" required>
-                <label for="size">المقاس:</label>
-                <input type="text" id="size" name="size" required>
-                <label for="color">اللون:</label>
-                <input type="text" id="color" name="color" required>
-                <label for="product">المنتج:</label>
-                <input type="text" id="product" name="product" required>
-                <button type="submit" id="submit-btn" class="cta-btn">إرسال طلب</button>
-            </form>
-        </div>
+    <!-- Product Grid -->
+    <div id="productsGrid" class="products-grid">
+      <!-- Products Rendered by JS -->
     </div>
 
-    <script src="script.js"></script>
+  </main>
+
+  <script src="script.js?v=4"></script>
 </body>
+
 </html>

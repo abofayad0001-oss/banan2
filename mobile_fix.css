@@ -1,0 +1,26 @@
+/* ========== Mobile Optimization (Performance) ========== */
+@media (max-width: 600px) {
+
+    .card,
+    .header,
+    .offer-overlay,
+    .modal__panel {
+        /* Disable expensive blur effects on mobile */
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        /* Use opaque/solid backgrounds instead */
+        background: rgba(26, 26, 26, 0.95);
+    }
+
+    .card {
+        /* Hint browser to promote to own layer */
+        will-change: transform;
+        /* Reduce shadow complexity */
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    .intro-title {
+        /* Optimize text stroke rendering if possible */
+        will-change: opacity, transform;
+    }
+}

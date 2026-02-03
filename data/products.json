@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "كوتشي Banan Runner - أزرق",
+    "price": 950,
+    "category": "رياضي",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 2,
+    "name": "كوتشي Banan Street - أبيض",
+    "price": 890,
+    "category": "سنيكرز",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 3,
+    "name": "كوتشي Banan Flex - أسود",
+    "price": 920,
+    "category": "كاجوال",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 4,
+    "name": "كوتشي Banan Pro - كحلي",
+    "price": 990,
+    "category": "رياضي",
+    "size": "39-46",
+    "image": "https://images.unsplash.com/photo-1608667508764-33cf0726b13a?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 5,
+    "name": "كوتشي Banan Air - أبيض/أسود",
+    "price": 975,
+    "category": "سنيكرز",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1626379616459-b2ce1d9decbc?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 6,
+    "name": "كوتشي Banan Sport - أحمر",
+    "price": 940,
+    "category": "رياضي",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1579338559194-a162d19bf842?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 7,
+    "name": "كوتشي Banan Daily - أبيض",
+    "price": 880,
+    "category": "كاجوال",
+    "size": "38-45",
+    "image": "https://images.unsplash.com/photo-1565814636199-ae8133055c1c?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 8,
+    "name": "كوتشي Banan Street 2 - رمادي",
+    "price": 910,
+    "category": "سنيكرز",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 9,
+    "name": "كوتشي Banan RunX - أسود",
+    "price": 995,
+    "category": "رياضي",
+    "size": "39-46",
+    "image": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 10,
+    "name": "كوتشي Banan Glide - أبيض/رمادي",
+    "price": 970,
+    "category": "كاجوال",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1465453869711-7e174808ace9?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 11,
+    "name": "كوتشي Banan Classic - أبيض",
+    "price": 900,
+    "category": "سنيكرز",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 12,
+    "name": "كوتشي Banan Prime - أسود مطفي",
+    "price": 1020,
+    "category": "سنيكرز",
+    "size": "39-46",
+    "image": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 13,
+    "name": "كوتشي Banan Edge - أسود/أبيض",
+    "price": 1000,
+    "category": "رياضي",
+    "size": "39-46",
+    "image": "https://images.unsplash.com/photo-1586525198428-225f6f12cff5?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 14,
+    "name": "كوتشي Banan Urban - كحلي",
+    "price": 960,
+    "category": "كاجوال",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 15,
+    "name": "كوتشي Banan Wave - أزرق فاتح",
+    "price": 955,
+    "category": "رياضي",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1549298916-f52d724204b4?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 16,
+    "name": "كوتشي Banan Sprint - أبيض",
+    "price": 935,
+    "category": "رياضي",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 17,
+    "name": "كوتشي Banan Street 3 - أسود",
+    "price": 905,
+    "category": "سنيكرز",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 18,
+    "name": "كوتشي Banan Lite - رمادي فاتح",
+    "price": 875,
+    "category": "كاجوال",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1528701800489-20be3c80a13c?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 19,
+    "name": "كوتشي Banan Classic 2 - أبيض/أسود",
+    "price": 965,
+    "category": "سنيكرز",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=70"
+  },
+  {
+    "id": 20,
+    "name": "كوتشي Banan Urban 2 - كحلي",
+    "price": 985,
+    "category": "كاجوال",
+    "size": "38-46",
+    "image": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1200&q=70"
+  }
+]

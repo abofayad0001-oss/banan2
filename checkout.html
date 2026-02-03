@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - BANAN</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;900&display=swap" rel="stylesheet">
+  <style>
+    .checkout-page {
+      padding: 2rem 0;
+      display: grid;
+      gap: 2rem;
+    }
+
+    @media(min-width: 900px) {
+      .checkout-page {
+        grid-template-columns: 1.5fr 1fr;
+      }
+    }
+
+    .form-row {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group {
+      flex: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group-full {
+      width: 100%;
+      margin-bottom: 1.5rem;
+    }
+
+    .order-summary {
+      background: var(--card-bg);
+      padding: 2rem;
+      border-radius: 8px;
+      height: fit-content;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">BANAN STORE</a>
+    </div>
+  </header>
+
+  <main class="container checkout-page">
+
+    <!-- Billing Details -->
+    <div class="billing-details">
+      <h2 style="margin-bottom: 1.5rem;">تفاصيل الفاتورة</h2>
+      <form id="checkoutForm">
+
+        <!-- Name Row -->
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">الاسم الأول *</label>
+            <input type="text" class="form-input" id="c_first_name">
+          </div>
+          <div class="form-group">
+            <label class="form-label">الاسم الأخير *</label>
+            <input type="text" class="form-input" id="c_last_name">
+          </div>
+        </div>
+
+        <!-- Country -->
+        <div class="form-group-full">
+          <label class="form-label">الدولة / المنطقة *</label>
+          <select class="form-input" id="c_country">
+            <option>مصر</option>
+          </select>
+        </div>
+
+        <!-- Street Address -->
+        <div class="form-group-full">
+          <label class="form-label">عنوان الشارع *</label>
+          <input type="text" class="form-input" id="c_address_1" placeholder="رقم المنزل واسم الشارع">
+        </div>
+
+        <!-- City -->
+        <div class="form-group-full">
+          <label class="form-label">المدينة / البلدة *</label>
+          <input type="text" class="form-input" id="c_city">
+        </div>
+
+        <!-- Governorate -->
+        <div class="form-group-full">
+          <label class="form-label">المحافظة *</label>
+          <select class="form-input" id="c_state">
+            <option value="">اختر محافظتك...</option>
+            <option value="Cairo">القاهرة</option>
+            <option value="Giza">الجيزة</option>
+            <option value="Alex">الإسكندرية</option>
+            <option value="Other">أخرى</option>
+          </select>
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group-full">
+          <label class="form-label">رقم الهاتف *</label>
+          <input type="tel" class="form-input" id="c_phone">
+        </div>
+
+        <!-- Email -->
+        <div class="form-group-full">
+          <label class="form-label">البريد الإلكتروني (اختياري)</label>
+          <input type="email" class="form-input" id="c_email">
+        </div>
+
+        <div class="form-group-full">
+          <label class="form-label">ملاحظات الطلب (اختياري)</label>
+          <textarea class="form-input" id="c_notes" rows="4"
+            placeholder="ملاحظات حول الطلب، مثل تفاصيل توصيل خاصة."></textarea>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="order-summary">
+      <h3 style="margin-bottom: 1.5rem;">طلبك</h3>
+
+      <div
+        style="display: flex; justify-content: space-between; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; margin-bottom: 1rem; font-size: 0.85rem; letter-spacing: 1px; color: var(--text-light);">
+        <span>المنتج</span>
+        <span>المجموع</span>
+      </div>
+
+      <div id="checkoutItems">
+        <!-- Rendered Items -->
+      </div>
+
+      <div class="summary-total"
+        style="display: flex; justify-content: space-between; margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1rem;">
+        <span>الإجمالي</span>
+        <span id="checkoutTotal">0 ج.م</span>
+      </div>
+
+      <div style="margin-top: 2rem; background: var(--bg); padding: 1rem; border-radius: 4px;">
+        <label style="display: flex; gap: 0.5rem; cursor: pointer;">
+          <input type="radio" checked>
+          <span>الدفع عند الاستلام</span>
+        </label>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-light);">ادفع نقدًا عند استلام الطلب.</p>
+      </div>
+
+      <button type="button" onclick="window.submitOrder()" class="btn btn--accent"
+        style="width: 100%; margin-top: 1.5rem; border-radius: 0;">تأكيد الطلب</button>
+
+      <p style="font-size: 0.75rem; color: var(--text-light); margin-top: 1rem;">
+        سيتم استخدام بياناتك الشخصية لمعالجة طلبك، ودعم تجربتك في هذا الموقع، ولأغراض أخرى موضحة في <a href="#"
+          style="text-decoration: underline;">سياسة الخصوصية</a>.
+      </p>
+    </div>
+
+  </main>
+
+  <script src="script.js?v=5"></script>
+</body>
+
+</html>

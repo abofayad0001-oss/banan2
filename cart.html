@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - VEIERA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;900&display=swap" rel="stylesheet">
+    <style>
+        .cart-page {
+            padding: 2rem 0;
+        }
+
+        .cart-title {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            font-weight: 900;
+        }
+
+        .cart-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .cart-table th {
+            text-align: right;
+            padding: 1rem;
+            border-bottom: 2px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .cart-table td {
+            padding: 1.5rem 1rem;
+            border-bottom: 1px solid var(--border);
+            vertical-align: middle;
+        }
+
+        .cart-item-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .cart-img {
+            width: 80px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 4px;
+            background: #f4f4f4;
+        }
+
+        .cart-details h4 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1rem;
+        }
+
+        .cart-meta {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .qty-controls {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--border);
+            width: fit-content;
+        }
+
+        .qty-btn {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .qty-val {
+            width: 30px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .remove-btn {
+            color: var(--danger);
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+
+        .cart-summary {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        .summary-total {
+            font-weight: 900;
+            font-size: 1.2rem;
+            border-top: 1px solid var(--border);
+            padding-top: 1rem;
+        }
+
+        @media(max-width: 768px) {
+            .desktop-only {
+                display: none;
+            }
+
+            .cart-table,
+            .cart-table tbody,
+            .cart-table tr,
+            .cart-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .cart-table tr {
+                margin-bottom: 2rem;
+                border-bottom: 1px solid var(--border);
+                padding-bottom: 1rem;
+                position: relative;
+            }
+
+            .cart-table td {
+                padding: 0.5rem 0;
+                border: none;
+            }
+
+            .cart-item-info {
+                align-items: flex-start;
+            }
+
+            .remove-btn {
+                position: absolute;
+                top: 0;
+                left: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">BANAN</a>
+        </div>
+    </header>
+
+    <main class="container cart-page">
+        <h1 class="cart-title">عربة التسوق</h1>
+
+        <div id="cartContent">
+            <!-- Rendered by JS -->
+            <table class="cart-table" id="cartTable">
+                <thead>
+                    <tr class="desktop-only">
+                        <th>المنتج</th>
+                        <th>السعر</th>
+                        <th>الكمية</th>
+                        <th>المجموع</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="cartItemsWrapper"></tbody>
+            </table>
+        </div>
+
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>المجموع الفرعي</span>
+                <span id="subtotalPrice">0 ج.م</span>
+            </div>
+            <div class="summary-row summary-total">
+                <span>الإجمالي</span>
+                <span id="totalPrice">0 ج.م</span>
+            </div>
+            <a href="checkout.html" class="btn btn--accent" style="margin-top: 1rem;">التقدم لإتمام الطلب</a>
+        </div>
+    </main>
+
+    <script src="script.js?v=4"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.renderCartPage) window.renderCartPage();
+        });
+    </script>
+</body>
+
+</html>
